@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monika Gharat | Computer Engineering Portfolio</title>
+  <meta name="description" content="Portfolio of Monika Kamalakar Gharat — B.Tech Computer Engineering student at MIT Academy of Engineering, Pune. Projects in Python, Digital Electronics, Drone Tech, and AI/Data Analytics certifications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-particles" aria-hidden="true"></canvas>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#about" class="brand">
+        <div class="brand-badge">M</div>
+        <div class="brand-text">
+          <span class="brand-label">PORTFOLIO</span>
+          <span class="brand-name">Monika K. Gharat</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link active" data-section="about">About</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#achievements" class="nav-link" data-section="achievements">Achievements</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn-connect">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          Connect
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#about" class="mobile-nav-link" data-section="about">About</a>
+      <a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a>
+      <a href="#education" class="mobile-nav-link" data-section="education">Education</a>
+      <a href="#achievements" class="mobile-nav-link" data-section="achievements">Achievements</a>
+      <a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / About Section -->
+    <section id="about" class="section hero-section page-section active-page">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div class="greeting-pill">
+            <span class="wave">👋</span>
+            <span>Hello there! Welcome to my portfolio</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="title-first">MONIKA</span>
+            <span class="title-last">GHARAT</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            <span class="typing-text">Computer Engineering Undergraduate</span><span class="cursor">|</span>
+          </p>
+
+          <p class="hero-bio">
+            Computer Engineering undergraduate at MIT Academy of Engineering, Alandi Pune. I am passionate about Python programming, Artificial Intelligence, Data Analytics, and building practical hardware-software systems. From digital logic circuits and gesture-controlled drones to applied ML and web development, I enjoy turning ideas into real-world solutions.
+          </p>
+
+          <!-- 2 Highlight Cards -->
+          <div class="highlight-cards">
+            <div class="highlight-card">
+              <div class="highlight-icon icon-purple">&lt;/&gt;</div>
+              <div>
+                <h3>Programming &amp; AI</h3>
+                <p>Building with Python, JavaScript, Data Science &amp; Applied AI.</p>
+              </div>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon icon-cyan">⚡</div>
+              <div>
+                <h3>Hardware &amp; Systems</h3>
+                <p>Exploring Digital Electronics, logic circuits &amp; Drone Tech.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Core Skills -->
+          <div class="skills-block">
+            <div class="mono-label">// CORE SKILLS</div>
+            <div class="skill-bars">
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span>Python &amp; Data Science</span>
+                  <span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-track"><div class="skill-fill fill-cyan" style="--w: 85%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span>AI &amp; Data Analytics (Tableau / ML)</span>
+                  <span class="skill-pct">82%</span>
+                </div>
+                <div class="skill-track"><div class="skill-fill fill-purple" style="--w: 82%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span>Digital Electronics &amp; Drone Tech</span>
+                  <span class="skill-pct">78%</span>
+                </div>
+                <div class="skill-track"><div class="skill-fill fill-pink" style="--w: 78%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span>JavaScript &amp; Web Development</span>
+                  <span class="skill-pct">75%</span>
+                </div>
+                <div class="skill-track"><div class="skill-fill fill-amber" style="--w: 75%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Info Cards -->
+          <div class="info-cards-grid">
+            <div class="info-card">
+              <div class="info-big text-purple">B.Tech</div>
+              <div class="info-sub">COMPUTER ENGINEERING</div>
+            </div>
+            <div class="info-card">
+              <div class="info-big text-magenta">MIT AOE</div>
+              <div class="info-sub">ALANDI PUNE · 2ND YEAR</div>
+            </div>
+            <div class="info-card info-card-wide">
+              <a href="mailto:monikagharat2103@gmail.com" class="info-email">monikagharat2103@gmail.com</a>
+              <div class="info-sub">EMAIL · PUNE, MAHARASHTRA, INDIA</div>
+            </div>
+          </div>
+
+          <!-- Tag Pills -->
+          <div class="tag-pills">
+            <span class="tag-pill">{ } Python &amp; DSA</span>
+            <span class="tag-pill">&gt;_ JavaScript &amp; Web</span>
+            <span class="tag-pill">🧠 Applied AI &amp; ML</span>
+            <span class="tag-pill">🔌 Digital Logic</span>
+            <span class="tag-pill">📊 Tableau &amp; Analytics</span>
+          </div>
+
+          <!-- Hero Action Buttons -->
+          <div class="hero-cta">
+            <a href="https://www.linkedin.com/in/monika-gharat-3b774a376" target="_blank" rel="noopener noreferrer" class="btn-primary">
+              LinkedIn Profile
+            </a>
+            <a href="https://youtu.be/HAJbf-3WUyk?si=mK_zARRbVTsCrWLE" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+              YouTube Tutorial
+            </a>
+            <a href="#contact" class="btn-secondary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              Contact Me
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right: Glowing Photo Frame -->
+        <div class="hero-right">
+          <div class="photo-frame-wrapper">
+            <div class="photo-glow"></div>
+            <div class="photo-frame">
+              <span class="corner corner-tl"></span>
+              <span class="corner corner-tr"></span>
+              <span class="corner corner-bl"></span>
+              <span class="corner corner-br"></span>
+              <img src="assets/images/profile.jpg" alt="Monika Gharat" class="profile-photo" />
+            </div>
+            <div class="status-badge">
+              <span class="status-bolt">⚡</span> Open to Internships
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section page-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-pill">• FEATURED WORK</div>
+          <h2 class="section-title">Projects &amp; Builds</h2>
+          <p class="section-desc">Hands-on builds spanning Python programming education, digital logic hardware, and drone systems.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 001 -->
+          <article class="project-card">
+            <div class="project-badge badge-cyan">YOUTUBE</div>
+            <div class="project-num">PROJECT / 001</div>
+            <h3 class="project-title">Python While Loop Tutorial</h3>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>Control Flow</span>
+              <span>Education</span>
+              <span>YouTube</span>
+            </div>
+            <p class="project-desc">
+              Explained the <code>while</code> loop concept in Python on YouTube with clear step-by-step logic, dry-run tracing, and practical examples.
+            </p>
+            <div class="problem-box">
+              <div class="problem-label">OBJECTIVE</div>
+              <p>Simplify iterative programming concepts for beginners through visual walkthroughs and clean code.</p>
+            </div>
+            <div class="project-preview" data-lightbox-src="https://img.youtube.com/vi/HAJbf-3WUyk/hqdefault.jpg" data-lightbox-title="Python While Loop Tutorial">
+              <img src="https://img.youtube.com/vi/HAJbf-3WUyk/hqdefault.jpg" alt="Python While Loop Tutorial Thumbnail" loading="lazy" />
+              <div class="yt-play-badge" aria-hidden="true">▶</div>
+              <button class="zoom-btn" type="button" aria-label="Expand preview">⤢</button>
+            </div>
+            <a href="https://youtu.be/HAJbf-3WUyk?si=mK_zARRbVTsCrWLE" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+              ▶ Watch Tutorial on YouTube
+            </a>
+          </article>
+
+          <!-- Project 002 -->
+          <article class="project-card">
+            <div class="project-badge badge-purple">HARDWARE</div>
+            <div class="project-num">PROJECT / 002</div>
+            <h3 class="project-title">Digital Electronics</h3>
+            <div class="tech-tags">
+              <span>Logic Circuits</span>
+              <span>Breadboard</span>
+              <span>IC Gates</span>
+              <span>LEDs</span>
+            </div>
+            <p class="project-desc">
+              Built and tested mini projects using digital logic circuits, integrated circuit (IC) gates, resistors, LEDs, and buzzer modules.
+            </p>
+            <div class="problem-box">
+              <div class="problem-label">PROBLEM STATEMENT</div>
+              <p>Translating Boolean algebra and truth tables into working, verified physical breadboard circuits.</p>
+            </div>
+            <div class="project-preview" data-lightbox-src="assets/images/project-digital-electronics.jpg" data-lightbox-title="Digital Electronics — Logic Circuit Mini Projects">
+              <img src="assets/images/project-digital-electronics.jpg" alt="Digital Electronics Breadboard Circuit" loading="lazy" />
+              <button class="zoom-btn" type="button" aria-label="Expand preview">⤢</button>
+            </div>
+          </article>
+
+          <!-- Project 003 -->
+          <article class="project-card">
+            <div class="project-badge badge-blue">IOT &amp; DRONES</div>
+            <div class="project-num">PROJECT / 003</div>
+            <h3 class="project-title">Drone Technology &amp; Gesture Controller</h3>
+            <div class="tech-tags">
+              <span>Drone Systems</span>
+              <span>ESP32</span>
+              <span>Hand Gesture</span>
+              <span>Surveillance</span>
+            </div>
+            <p class="project-desc">
+              Analyzed the working and applications of drones in surveillance and delivery systems, alongside a hand-gesture drone controller prototype.
+            </p>
+            <div class="problem-box">
+              <div class="problem-label">PROBLEM STATEMENT</div>
+              <p>Exploring intuitive contactless flight control and real-world UAV deployment in surveillance and logistics.</p>
+            </div>
+            <div class="project-preview" data-lightbox-src="assets/images/project-drone.jpg" data-lightbox-title="Hand Gesture Controller for Drone">
+              <img src="assets/images/project-drone.jpg" alt="Hand Gesture Controller for Drone" loading="lazy" />
+              <button class="zoom-btn" type="button" aria-label="Expand preview">⤢</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & National Rankings Section -->
+    <section id="education" class="section page-section">
+      <div class="container edu-split">
+        <!-- Left: Education Timeline -->
+        <div class="edu-col">
+          <div class="section-pill">• ACADEMIC JOURNEY</div>
+          <h2 class="section-title">Education Timeline</h2>
+          <div class="title-underline"></div>
+
+          <div class="timeline">
+            <!-- College -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <div class="edu-badge">MIT ACADEMY OF ENGINEERING</div>
+                <h3>MIT Academy of Engineering, Alandi Pune</h3>
+                <div class="edu-meta">B.TECH COMPUTER ENGINEERING · 2ND YEAR</div>
+
+                <div class="gpa-row">
+                  <div class="gpa-box">
+                    <span class="gpa-label">1ST YEAR CGPA</span>
+                    <span class="gpa-val">8.00</span>
+                  </div>
+                  <div class="gpa-box">
+                    <span class="gpa-label">CURRENT STATUS</span>
+                    <span class="gpa-val text-cyan">2nd Year</span>
+                  </div>
+                </div>
+
+                <p class="edu-desc">
+                  Building strong foundations in computer engineering, Python programming, data analytics, applied AI, and digital systems.
+                </p>
+
+                <div class="course-tags">
+                  <span>Python Programming</span>
+                  <span>Data Structures</span>
+                  <span>Digital Electronics</span>
+                  <span>Applied AI &amp; ML</span>
+                  <span>Data Analytics</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 12th -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <div class="edu-badge badge-outline">HSC BOARD · 12TH</div>
+                <h3>Dharmaveer Anand Dighe College, Shahapur</h3>
+                <div class="edu-meta">THANE, MAHARASHTRA · SCIENCE (PCM)</div>
+                <p class="edu-desc">
+                  Completed Higher Secondary Certificate (HSC) in Physics, Chemistry, and Mathematics while preparing for national engineering entrance exams.
+                </p>
+              </div>
+            </div>
+
+            <!-- 10th -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-card">
+                <div class="edu-badge-row">
+                  <span class="edu-badge badge-outline">SSC BOARD</span>
+                  <span class="edu-badge badge-score">86.60%</span>
+                </div>
+                <h3>M. N. Barora M. V., Shahapur</h3>
+                <div class="edu-meta">SECONDARY SCHOOL CERTIFICATE (10TH)</div>
+                <p class="edu-desc">
+                  Completed secondary schooling with 86.60% aggregate in the Maharashtra State SSC Board examination.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: National Rankings -->
+        <div class="rank-col">
+          <div class="section-pill">• NATIONAL RANKINGS</div>
+          <h2 class="section-title">India's Toughest Entrances</h2>
+          <div class="title-underline"></div>
+          <p class="rank-intro">
+            Qualified India's premier engineering entrance examinations — JEE Mains, MHT-CET, and JEE Advanced.
+          </p>
+
+          <div class="exam-cards">
+            <!-- JEE Mains -->
+            <div class="exam-card">
+              <div class="exam-header">
+                <div class="exam-title">
+                  <span class="exam-icon">🏅</span>
+                  <span>JEE Mains (2025)</span>
+                </div>
+                <span class="qualified-pill">QUALIFIED ✓ · 92.70 %ile</span>
+              </div>
+              <div class="scorecard-thumb" data-lightbox-src="assets/certs/jee-mains.jpg" data-lightbox-title="JEE (Main) 2025 — NTA Score Card (92.70 Percentile)">
+                <img src="assets/certs/jee-mains.jpg" alt="JEE Mains 2025 Scorecard" loading="lazy" />
+              </div>
+              <div class="scorecard-hint">Click to view full scorecard</div>
+            </div>
+
+            <!-- MHT-CET -->
+            <div class="exam-card">
+              <div class="exam-header">
+                <div class="exam-title">
+                  <span class="exam-icon">🏅</span>
+                  <span>MHT-CET (2025 PCM)</span>
+                </div>
+                <span class="qualified-pill">QUALIFIED ✓ · 92.69 %ile</span>
+              </div>
+              <div class="scorecard-thumb" data-lightbox-src="assets/certs/mht-cet.jpg" data-lightbox-title="MAH-MHT CET (PCM) 2025 — Score Card (92.69 Percentile)">
+                <img src="assets/certs/mht-cet.jpg" alt="MHT-CET 2025 Scorecard" loading="lazy" />
+              </div>
+              <div class="scorecard-hint">Click to view full scorecard</div>
+            </div>
+
+            <!-- JEE Advanced -->
+            <div class="exam-card exam-card-compact">
+              <div class="exam-header">
+                <div class="exam-title">
+                  <span class="exam-icon">🎖️</span>
+                  <span>JEE Advanced (2025)</span>
+                </div>
+                <span class="qualified-pill">QUALIFIED ✓</span>
+              </div>
+              <p class="exam-note">
+                Successfully qualified for JEE Advanced 2025 among top national candidates from JEE Mains.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Certifications Section -->
+    <section id="achievements" class="section page-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-pill">• VERIFIED CREDENTIALS</div>
+          <h2 class="section-title">Certificates &amp; Achievements</h2>
+          <p class="section-desc">Industry-recognized internships and certifications in Artificial Intelligence, Python, Data Analytics, JavaScript, and Tableau. Click any certificate to inspect.</p>
+        </div>
+
+        <div class="certs-grid">
+          <div class="cert-card" data-lightbox-src="assets/certs/cert-cisco-internship.jpg" data-lightbox-title="Cisco AICTE Virtual Internship Program 2026 — Artificial Intelligence">
+            <div class="cert-img-wrap">
+              <img src="assets/certs/cert-cisco-internship.jpg" alt="Cisco AICTE Virtual Internship Certificate" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <div class="cert-issuer">CISCO · AICTE · MINISTRY OF EDUCATION</div>
+              <h3>Virtual Internship Program in AI</h3>
+              <div class="cert-date">Jun – Aug 2026</div>
+            </div>
+          </div>
+
+          <div class="cert-card" data-lightbox-src="assets/certs/cert-cii-ai.png" data-lightbox-title="Foundational Course on Applied Machine Learning and AI — CII / INDIAai / HP">
+            <div class="cert-img-wrap">
+              <img src="assets/certs/cert-cii-ai.png" alt="CII Applied Machine Learning and AI Certificate" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <div class="cert-issuer">CII · INDIAai · HP CENTRE FOR AI</div>
+              <h3>Applied Machine Learning &amp; AI</h3>
+              <div class="cert-date">04 Aug 2026</div>
+            </div>
+          </div>
+
+          <div class="cert-card" data-lightbox-src="assets/certs/cert-cisco-ds-python.png" data-lightbox-title="Data Science Essentials with Python — Cisco Networking Academy">
+            <div class="cert-img-wrap">
+              <img src="assets/certs/cert-cisco-ds-python.png" alt="Data Science Essentials with Python Certificate" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <div class="cert-issuer">CISCO NETWORKING ACADEMY</div>
+              <h3>Data Science Essentials with Python</h3>
+              <div class="cert-date">23 Jun 2026</div>
+            </div>
+          </div>
+
+          <div class="cert-card" data-lightbox-src="assets/certs/cert-cisco-js.png" data-lightbox-title="JavaScript Essentials 1 — Cisco Networking Academy & JS Institute">
+            <div class="cert-img-wrap">
+              <img src="assets/certs/cert-cisco-js.png" alt="JavaScript Essentials 1 Certificate" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <div class="cert-issuer">CISCO · JS INSTITUTE</div>
+              <h3>JavaScript Essentials 1</h3>
+              <div class="cert-date">23 Jun 2026</div>
+            </div>
+          </div>
+
+          <div class="cert-card" data-lightbox-src="assets/certs/cert-cisco-modern-ai.png" data-lightbox-title="Introduction to Modern AI — MIT AOE / Cisco Networking Academy">
+            <div class="cert-img-wrap">
+              <img src="assets/certs/cert-cisco-modern-ai.png" alt="Introduction to Modern AI Certificate" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <div class="cert-issuer">MIT AOE · CISCO NETACAD</div>
+              <h3>Introduction to Modern AI</h3>
+              <div class="cert-date">10 Jun 2026</div>
+            </div>
+          </div>
+
+          <div class="cert-card" data-lightbox-src="assets/certs/cert-cisco-data-analytics.jpg" data-lightbox-title="Data Analytics Essentials — MIT AOE / Cisco Networking Academy">
+            <div class="cert-img-wrap">
+              <img src="assets/certs/cert-cisco-data-analytics.jpg" alt="Data Analytics Essentials Certificate" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <div class="cert-issuer">MIT AOE · CISCO NETACAD</div>
+              <h3>Data Analytics Essentials</h3>
+              <div class="cert-date">09 Jun 2026</div>
+            </div>
+          </div>
+
+          <div class="cert-card" data-lightbox-src="assets/certs/cert-cisco-apply-ai.jpg" data-lightbox-title="Apply AI: Analyze Customer Reviews — MIT AOE / Cisco Networking Academy">
+            <div class="cert-img-wrap">
+              <img src="assets/certs/cert-cisco-apply-ai.jpg" alt="Apply AI: Analyze Customer Reviews Certificate" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <div class="cert-issuer">MIT AOE · CISCO NETACAD</div>
+              <h3>Apply AI: Analyze Customer Reviews</h3>
+              <div class="cert-date">09 Jun 2026</div>
+            </div>
+          </div>
+
+          <div class="cert-card" data-lightbox-src="assets/certs/cert-infosys-tableau.jpg" data-lightbox-title="Tableau Course Completion Certificate — Infosys Springboard">
+            <div class="cert-img-wrap">
+              <img src="assets/certs/cert-infosys-tableau.jpg" alt="Infosys Springboard Tableau Certificate" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <div class="cert-issuer">INFOSYS SPRINGBOARD</div>
+              <h3>Tableau</h3>
+              <div class="cert-date">23 Mar 2026</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section page-section">
+      <div class="container contact-wrap">
+        <div class="section-pill">• GET IN TOUCH</div>
+        <h2 class="contact-title">Let’s Connect!</h2>
+        <p class="contact-sub">
+          Whether for engineering discussions, collaborations, or internship opportunities — I’d love to hear from you!
+        </p>
+
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/monika-gharat-3b774a376" target="_blank" rel="noopener noreferrer" class="contact-chip">LinkedIn</a>
+          <a href="https://youtu.be/HAJbf-3WUyk?si=mK_zARRbVTsCrWLE" target="_blank" rel="noopener noreferrer" class="contact-chip">YouTube</a>
+          <a href="mailto:monikagharat2103@gmail.com" class="contact-chip contact-chip-active">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            Email Me
+          </a>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="senderName">YOUR NAME</label>
+              <input type="text" id="senderName" name="name" placeholder="Enter your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">YOUR EMAIL</label>
+              <input type="email" id="senderEmail" name="email" placeholder="Enter your email" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="senderMessage">MESSAGE</label>
+            <textarea id="senderMessage" name="message" rows="5" placeholder="Type your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Send Message
+          </button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Monika Kamalakar Gharat · MIT AOE, Pune</span>
+      <span class="mono-label">BUILT WITH HTML · CSS · JS</span>
+    </div>
+  </footer>
+
+  <!-- Verification Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">✕</button>
+      <div class="lightbox-img-wrap">
+        <img src="" alt="" id="lightboxImg" />
+      </div>
+      <div class="lightbox-footer">
+        <div class="mono-label">// VERIFICATION VIEW</div>
+        <div class="lightbox-title" id="lightboxTitle"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
